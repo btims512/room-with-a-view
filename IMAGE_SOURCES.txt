@@ -1,0 +1,43 @@
+IMAGE SOURCES
+
+Pages 1 to 3: Third-party publication, “How We Shoot HDR Real Estate Photography”
+https://higleysmedia.com/how-we-shoot-hdr-real-estate-photography/
+
+Files are in assets/images/bedroom/ and assets/images/family-room/.
+
+Local filename                 Downloaded room / original filename
+bedroom_bright_aligned.jpg     Bedroom/132A1905.JPG (aligned to finished)
+bedroom_dark.jpg               Bedroom/132A1904.JPG
+bedroom_finished.jpg           Bedroom/photo_2003.jpg
+family_1.jpg                   Family-Room/132A1863.JPG
+family_2.jpg                   Family-Room/132A1864.JPG
+family_3.jpg                   Family-Room/132A1862.JPG
+family_4.jpg                   Family-Room/132A1865.JPG
+family_5.jpg                   Family-Room/132A1866.JPG
+family_finished.jpg            Family-Room/photo_1995.jpg
+
+The family-room brackets are presented from darkest to brightest. Exact EV
+labels are omitted because the downloaded JPEGs do not carry reliable EV
+metadata. The bedroom and family-room finals are published edits, not
+camera brackets. The bright bedroom export was geometrically registered
+to its final for a stationary before/after comparison; its exposure values
+were not simulated. This source record is separate from the learner UI.
+Reuse permission confirmed by the course author.
+
+Page 4 (files in assets/images/living-room/): Ben Tims Media's own
+photography of a living room. JPEG previews extracted from the following
+original Nikon NEF files and resized for local display:
+
+living_room_minus4.jpg       DSC_2497.NEF  (−4 EV)
+living_room_0.jpg            DSC_2496.NEF  ( 0 EV)
+living_room_plus2.jpg        DSC_2499.NEF  (+2 EV)
+living_room_finished.jpg     separate finished edit of the same room
+
+DSC_2511.NEF and DSC_2513.NEF show another camera position and are not
+included. These three exposures match one composition. The finished photo
+is from the same room, but these exact RAWs are not documented as its
+editing inputs.
+
+Comparison framing is registered in the display using measured perspective
+transforms and a shared crop for each room. This keeps structural features
+aligned while preserving the supplied exposures and finished edits.

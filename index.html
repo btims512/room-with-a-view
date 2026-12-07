@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Room with a View: a real estate photography lesson</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <main class="app">
+        <h1 class="screen-reader">Room with a View</h1>
+        <header class="mast">
+          <details class="outline-toggle">
+            <summary title="Chapters">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <rect x="2.5" y="3.5" width="19" height="17" rx="3" />
+                <path d="M8.5 3.5v17" />
+              </svg>
+              <span class="screen-reader">Chapters</span>
+            </summary>
+            <ol class="chapter-list">
+              <li>
+                <button class="chapter-item" type="button" data-chapter="1" disabled>
+                  <span class="chapter-name">01 · Notice</span>
+                  <span class="chapter-state">Upcoming</span>
+                </button>
+              </li>
+              <li>
+                <button class="chapter-item" type="button" data-chapter="2" disabled>
+                  <span class="chapter-name">02 · The method</span>
+                  <span class="chapter-state">Upcoming</span>
+                </button>
+              </li>
+              <li>
+                <button class="chapter-item" type="button" data-chapter="3" disabled>
+                  <span class="chapter-name">03 · Five frames</span>
+                  <span class="chapter-state">Upcoming</span>
+                </button>
+              </li>
+              <li>
+                <button class="chapter-item" type="button" data-chapter="4" disabled>
+                  <span class="chapter-name">04 · Build the blend</span>
+                  <span class="chapter-state">Upcoming</span>
+                </button>
+              </li>
+              <li>
+                <button class="chapter-item" type="button" data-chapter="5" disabled>
+                  <span class="chapter-name">05 · Knowledge check</span>
+                  <span class="chapter-state">Upcoming</span>
+                </button>
+              </li>
+              <li>
+                <button class="chapter-item" type="button" data-chapter="6" disabled>
+                  <span class="chapter-name">06 · Take it with you</span>
+                  <span class="chapter-state">Upcoming</span>
+                </button>
+              </li>
+            </ol>
+          </details>
+          <div class="mast-title">Room with a View</div>
+          <div class="meta">SELF GUIDED · ~6 MIN</div>
+        </header>
+
+        <section class="slide active" id="slide-1" aria-labelledby="title-1">
+          <div class="slide-top">
+            <div class="opening-copy">
+              <div class="eyebrow">01 / Notice</div>
+              <h2 id="title-1" tabindex="-1">Where did the view go?</h2>
+              <p class="lead">
+                You photograph a bright room for a property listing. The room looks inviting, but
+                the view outside turns white. Those lost bright details are called blown highlights,
+                or highlight clipping. Compare the bright exposure with the finished photo.
+              </p>
+            </div>
+          </div>
+          <div class="slide-content">
+            <div class="opening-grid">
+              <div class="stage">
+                <div class="stage-head">
+                  <strong>One scene, two results</strong>
+                  <span class="small">Drag image to compare</span>
+                </div>
+                <div
+                  class="comparison"
+                  id="comparison"
+                  data-split="50"
+                  role="slider"
+                  tabindex="0"
+                  aria-label="Compare the bright bedroom exposure with the finished photograph"
+                  aria-describedby="comparison-help"
+                  aria-orientation="horizontal"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="50"
+                  aria-valuetext="50% finished photograph revealed"
+                >
+                  <img
+                    draggable="false"
+                    src="assets/images/bedroom/bedroom_bright_aligned.jpg"
+                    width="1000"
+                    height="753"
+                    alt=""
+                  />
+                  <div class="after">
+                    <img
+                      draggable="false"
+                      src="assets/images/bedroom/bedroom_finished.jpg"
+                      width="1000"
+                      height="753"
+                      alt=""
+                    />
+                  </div>
+                  <div class="divider" aria-hidden="true"></div>
+                </div>
+                <p class="screen-reader" id="comparison-help">
+                  Drag across the photo, or use Left and Right arrow keys. Home shows the bright
+                  exposure; End shows the finished photograph.
+                </p>
+              </div>
+              <aside class="opening-guide">
+                <h3>Why it happens</h3>
+                <p>
+                  The room and outdoor view have different brightness levels. An exposure that works
+                  for the room can wash out the windows.
+                </p>
+                <hr />
+                <h3>Your goal</h3>
+                <p>
+                  Learn to choose and blend exposures so the bright view and the darker room both
+                  keep their detail and still look natural.
+                </p>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section class="slide" id="slide-2" aria-labelledby="title-2">
+          <div class="slide-top">
+            <div class="eyebrow">02 / The method</div>
+            <h2 id="title-2" tabindex="-1">What is a window pull?</h2>
+            <p class="lead">
+              In real estate photography, a window pull blends a room exposure with a darker,
+              aligned frame that preserves the view through a window or glass door. This bedroom has
+              a bright-outside, dark-inside challenge. Bracketing and blending can help with other
+              high-contrast scenes, too.
+            </p>
+          </div>
+          <div class="slide-content">
+            <div class="method">
+              <div class="method-visual">
+                <div class="stage">
+                  <div class="stage-head">
+                    <strong>A darker frame holds the view</strong>
+                    <span class="small">Darker bracket exposure</span>
+                  </div>
+                  <div class="photo-area" data-badge="Darker bedroom bracket">
+                    <img
+                      draggable="false"
+                      src="assets/images/bedroom/bedroom_dark.jpg"
+                      width="1000"
+                      height="753"
+                      alt="darker bedroom bracket showing the view through the windows while the bedroom remains dim"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="method-copy">
+                <strong>One frame for the room. One for the view.</strong>
+                <p>
+                  Keep the camera fixed. Merge brackets to HDR in Lightroom Classic, or blend
+                  aligned layers with masks in Photoshop. Then refine tone, color, edges, and
+                  cleanup for a natural finish.
+                </p>
+                <p class="mini-rule">
+                  Three or five exposures can work. Cover the scene’s full brightness range.
+                </p>
+                <button
+                  class="reveal-button"
+                  type="button"
+                  id="method-reveal"
+                  aria-expanded="false"
+                  aria-controls="method-insight"
+                >
+                  Why keep a dark frame?
+                  <span class="reveal-cue" id="method-cue" aria-hidden="true">
+                    Open
+                    <svg viewBox="0 0 24 24" focusable="false"><path d="m5 9 7 7 7-7" /></svg>
+                  </span>
+                  <span class="completion-check" id="method-check" aria-hidden="true" hidden>
+                    ✓
+                  </span>
+                </button>
+                <p class="method-insight" id="method-insight" hidden>
+                  The dark frame preserves outdoor detail. Blend only the area the finished photo
+                  needs.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="slide" id="slide-3" aria-labelledby="title-3">
+          <div class="slide-top">
+            <div class="eyebrow">03 / Capture plan</div>
+            <h2 id="title-3" tabindex="-1">Five frames. One scene.</h2>
+            <p class="lead">
+              Explore five aligned exposures of this family room, from darkest to brightest. Frame 1
+              is open; select the other four to see what each contributes. Then view the finished
+              edit.
+            </p>
+          </div>
+          <div class="slide-content">
+            <div class="bracket">
+              <div class="stage">
+                <div class="stage-head">
+                  <strong id="frame-name">1 / Protect the view</strong>
+                  <span class="small">Darkest → brightest</span>
+                </div>
+                <div class="photo-area" data-badge="Family room bracket · darkest">
+                  <img
+                    draggable="false"
+                    id="frame-image"
+                    src="assets/images/family-room/family_1.jpg"
+                    width="1000"
+                    height="753"
+                    alt="Darkest family-room bracket, with window detail retained and the interior dark"
+                  />
+                  <img
+                    draggable="false"
+                    id="frame-finished-image"
+                    src="assets/images/family-room/family_finished.jpg"
+                    width="1000"
+                    height="753"
+                    alt="Published finished family-room photo with detail through the windows and balanced room tones"
+                    hidden
+                  />
+                </div>
+              </div>
+              <div
+                class="frame-list"
+                role="group"
+                aria-label="Explore five bracketed exposures and finished edit"
+              >
+                <button
+                  class="frame-button"
+                  type="button"
+                  data-frame="1"
+                  data-viewed="true"
+                  aria-pressed="true"
+                >
+                  <span class="num">1</span>
+                  <span>
+                    <b>Protect the view</b>
+                    <small>Darkest</small>
+                  </span>
+                  <span class="completion-check" aria-hidden="true">✓</span>
+                  <span class="screen-reader frame-status">Viewed</span>
+                </button>
+                <button
+                  class="frame-button"
+                  type="button"
+                  data-frame="2"
+                  data-viewed="false"
+                  aria-pressed="false"
+                >
+                  <span class="num">2</span>
+                  <span>
+                    <b>Hold bright edges</b>
+                    <small>Still dark</small>
+                  </span>
+                  <span class="completion-check" aria-hidden="true" hidden>✓</span>
+                  <span class="screen-reader frame-status"></span>
+                </button>
+                <button
+                  class="frame-button"
+                  type="button"
+                  data-frame="3"
+                  data-viewed="false"
+                  aria-pressed="false"
+                >
+                  <span class="num">3</span>
+                  <span>
+                    <b>Anchor the space</b>
+                    <small>Middle</small>
+                  </span>
+                  <span class="completion-check" aria-hidden="true" hidden>✓</span>
+                  <span class="screen-reader frame-status"></span>
+                </button>
+                <button
+                  class="frame-button"
+                  type="button"
+                  data-frame="4"
+                  data-viewed="false"
+                  aria-pressed="false"
+                >
+                  <span class="num">4</span>
+                  <span>
+                    <b>Open interior detail</b>
+                    <small>Brighter</small>
+                  </span>
+                  <span class="completion-check" aria-hidden="true" hidden>✓</span>
+                  <span class="screen-reader frame-status"></span>
+                </button>
+                <button
+                  class="frame-button"
+                  type="button"
+                  data-frame="5"
+                  data-viewed="false"
+                  aria-pressed="false"
+                >
+                  <span class="num">5</span>
+                  <span>
+                    <b>Reach the shadows</b>
+                    <small>Brightest</small>
+                  </span>
+                  <span class="completion-check" aria-hidden="true" hidden>✓</span>
+                  <span class="screen-reader frame-status"></span>
+                </button>
+                <button
+                  class="frame-finish"
+                  id="frame-finish"
+                  type="button"
+                  aria-pressed="false"
+                  hidden
+                >
+                  See finished edit →
+                </button>
+                <div class="frame-detail" id="frame-detail" aria-live="polite">
+                  <strong>1 · Protect the view</strong>
+                  The darkest frame retains detail near the brightest windows.
+                </div>
+                <span
+                  class="screen-reader"
+                  id="frame-finish-status"
+                  role="status"
+                  aria-live="polite"
+                ></span>
+              </div>
+            </div>
+            <p class="asset-note">
+              Five actual bracket exposures, shown darkest to brightest. The published finished
+              photo includes further editing; a final result may use only the frames it needs.
+            </p>
+          </div>
+        </section>
+
+        <section class="slide" id="slide-4" aria-labelledby="title-4">
+          <div class="slide-top">
+            <div class="eyebrow">04 / Build the blend</div>
+            <h2 id="title-4" tabindex="-1">Three exposures can be enough.</h2>
+            <p class="lead">
+              Compare three aligned exposures: −4 EV for the view, 0 EV for the room, and +2 EV for
+              the shadows. Select points 1 to 3 beside the glass door, sofa, and leaves. Then reveal
+              the finished photograph.
+            </p>
+          </div>
+          <div class="slide-content">
+            <div class="blend">
+              <div class="method-visual">
+                <div class="stage">
+                  <div class="stage-head">
+                    <strong id="blend-name">Explore the room</strong>
+                    <span class="small" id="blend-source">0 EV reference</span>
+                  </div>
+                  <div class="photo-area" id="blend-photo" data-badge="Room reference · 0 EV">
+                    <img
+                      draggable="false"
+                      id="blend-image"
+                      src="assets/images/living-room/living_room_0.jpg"
+                      width="2576"
+                      height="1720"
+                      alt="0 EV living-room bracket, ready to explore"
+                    />
+                    <img
+                      draggable="false"
+                      id="blend-finished-image"
+                      src="assets/images/living-room/living_room_finished.jpg"
+                      width="2200"
+                      height="1469"
+                      alt="Finished living-room photograph with balanced exterior and interior detail"
+                      hidden
+                    />
+                    <button
+                      class="hotspot"
+                      type="button"
+                      data-insight="1"
+                      data-viewed="false"
+                      aria-pressed="false"
+                    >
+                      <span class="hotspot-number">1</span>
+                      <span class="hotspot-label">View</span>
+                    </button>
+                    <button
+                      class="hotspot"
+                      type="button"
+                      data-insight="2"
+                      data-viewed="false"
+                      aria-pressed="false"
+                      disabled
+                    >
+                      <span class="hotspot-number">2</span>
+                      <span class="hotspot-label">Room</span>
+                    </button>
+                    <button
+                      class="hotspot"
+                      type="button"
+                      data-insight="3"
+                      data-viewed="false"
+                      aria-pressed="false"
+                      disabled
+                    >
+                      <span class="hotspot-number">3</span>
+                      <span class="hotspot-label">Shadows</span>
+                    </button>
+                    <div class="finish-overlay">
+                      <button type="button" id="blend-finish" aria-pressed="false" hidden disabled>
+                        Put it all together
+                        <span class="completion-check" aria-hidden="true" hidden>✓</span>
+                        <span class="finish-arrow" aria-hidden="true">›</span>
+                      </button>
+                    </div>
+                    <span id="blend-confirm" aria-hidden="true" hidden>
+                      <svg viewBox="0 0 40 40" focusable="false"><path d="m9 20 8 8 15-17" /></svg>
+                    </span>
+                    <span id="shutter-effect" aria-hidden="true">
+                      <span class="capture-flash"></span>
+                    </span>
+                  </div>
+                  <div class="build-caption">
+                    <p id="blend-caption" role="status" aria-live="polite">
+                      Start at the glass door. Which exposure keeps the view beyond it?
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="scene-guide">
+                <p class="guide-kicker" id="blend-progress-label">01 / Start at the view</p>
+                <h3 id="blend-guide-title" tabindex="-1">Explore the exposure choices.</h3>
+                <p class="guide-copy" id="blend-guide-copy">
+                  Select 1 · View beside the glass door. Then explore the sofa and shaded leaves.
+                  Each exposure changes the whole frame.
+                </p>
+                <div class="guide-progress" role="group" aria-label="Three areas to explore">
+                  <span class="guide-tick" data-guide-tick="1" data-viewed="false">1</span>
+                  <span class="guide-tick" data-guide-tick="2" data-viewed="false">2</span>
+                  <span class="guide-tick" data-guide-tick="3" data-viewed="false">3</span>
+                  <span id="blend-count" aria-live="polite">0 of 3 explored</span>
+                </div>
+                <button class="review-button" id="review-brackets" type="button" hidden>
+                  Review the exposure points
+                </button>
+                <div class="taste">
+                  <b>The taste test</b>
+                  <p>
+                    Use only the exposures the image needs. The finished view should belong to the
+                    room.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <p class="asset-note">
+              Three original camera exposures (−4, 0, +2 EV), shown as JPEG previews from the RAW
+              files. The finished photograph is a separate edit of this room; these exposures
+              demonstrate available detail, not the documented layers used to make it.
+            </p>
+          </div>
+        </section>
+
+        <section class="slide" id="slide-5" aria-labelledby="title-5">
+          <div class="slide-top">
+            <div class="eyebrow">05 / Check your judgment</div>
+            <h2 id="title-5" tabindex="-1">Knowledge check.</h2>
+          </div>
+          <div class="slide-content">
+            <div class="quiz-intro" id="quiz-intro">
+              <h3>Ready to make the call?</h3>
+              <p>
+                Apply what you learned about capturing and blending a bright view with a shaded
+                interior.
+              </p>
+              <p class="quiz-facts">5 questions · 60% to pass · No time limit</p>
+              <p>
+                Choose one answer for each question. You’ll receive feedback after each choice. Get
+                at least three correct to pass, or retry the questions if needed.
+              </p>
+              <button class="button" type="button" id="quiz-start">Start knowledge check →</button>
+            </div>
+            <div class="question" id="quiz-panel" hidden>
+              <p class="quiz-meta" id="quiz-count">Question 1 of 5</p>
+              <h3 id="quiz-question" tabindex="-1"></h3>
+              <div class="choices" id="quiz-choices" role="group" aria-labelledby="quiz-question">
+                <button class="choice" type="button" data-answer="0">
+                  <span class="letter">A</span>
+                  <span class="answer-text"></span>
+                </button>
+                <button class="choice" type="button" data-answer="1">
+                  <span class="letter">B</span>
+                  <span class="answer-text"></span>
+                </button>
+                <button class="choice" type="button" data-answer="2">
+                  <span class="letter">C</span>
+                  <span class="answer-text"></span>
+                </button>
+              </div>
+              <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+              <div class="quiz-actions">
+                <button
+                  class="button"
+                  id="quiz-advance"
+                  type="button"
+                  aria-describedby="feedback"
+                  hidden
+                >
+                  Next question →
+                </button>
+              </div>
+            </div>
+            <div class="quiz-result" id="quiz-result" hidden role="status" aria-live="polite">
+              <h3 id="result-title" tabindex="-1"></h3>
+              <p id="result-detail"></p>
+              <button class="button" id="quiz-retry" type="button" hidden>
+                Try the five questions again
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="slide" id="slide-6" aria-labelledby="title-6">
+          <div class="end">
+            <div class="eyebrow">06 / Take it with you</div>
+            <h2 id="title-6" tabindex="-1">Keep both stories.</h2>
+            <p class="lead">
+              Keep the room and the view feeling like the same moment. When a scene has bright areas
+              and deep shade, use only the exposures and edits it needs.
+            </p>
+            <div class="end-grid">
+              <div>
+                <b>CAPTURE</b>
+                <span>Keep the camera fixed; bracket for the scene’s brightness range.</span>
+              </div>
+              <div>
+                <b>SELECT</b>
+                <span>Choose frames with useful interior and exterior detail.</span>
+              </div>
+              <div>
+                <b>BLEND</b>
+                <span>Keep edges clean and outdoor brightness believable.</span>
+              </div>
+            </div>
+            <div class="credits">
+              <details>
+                <summary>About the photos</summary>
+                <p>
+                  The bedroom and family-room scenes use aligned bracket exposures and separately
+                  published finished photos. The living-room scene uses three original RAW exposures
+                  (−4, 0, +2 EV), shown as JPEG previews, and a separate finished edit of the same
+                  room. The brackets show the detail available to blend, not a record of how each
+                  finished photo was edited.
+                </p>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <nav class="nav" aria-label="Lesson navigation">
+          <div class="nav-actions">
+            <button
+              class="nav-arrow"
+              type="button"
+              id="back-button"
+              aria-label="Previous section"
+              title="Previous section"
+              disabled
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M15.5 4.5 8 12l7.5 7.5" />
+              </svg>
+            </button>
+            <button
+              class="nav-arrow primary"
+              type="button"
+              id="next-button"
+              aria-label="Next section"
+              title="Next section"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M8.5 4.5 16 12l-7.5 7.5" />
+              </svg>
+            </button>
+          </div>
+        </nav>
+        <dialog
+          class="exit-dialog"
+          id="exit-quiz-dialog"
+          aria-labelledby="exit-title"
+          aria-describedby="exit-description"
+        >
+          <h3 id="exit-title">Exit the knowledge check?</h3>
+          <p id="exit-description">
+            Your answers in this attempt will be cleared. When you return, you’ll start the five
+            questions over.
+          </p>
+          <div class="exit-actions">
+            <button class="button secondary" type="button" id="stay-quiz">Stay in quiz</button>
+            <button class="button" type="button" id="confirm-exit">
+              Exit and start over later
+            </button>
+          </div>
+        </dialog>
+      </main>
+      <aside class="chapter-panel" id="lesson-outline" aria-label="Lesson chapters">
+        <div class="chapter-inner">
+          <div class="sidebar-brand">
+            <span>B</span>
+            <strong>BEN TIMS MEDIA</strong>
+            <button
+              class="sidebar-toggle"
+              type="button"
+              id="sidebar-toggle"
+              aria-controls="lesson-outline"
+              aria-expanded="true"
+              aria-label="Hide lesson outline"
+              title="Hide lesson outline"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <rect x="2.5" y="3.5" width="19" height="17" rx="3" />
+                <path d="M8.5 3.5v17" />
+              </svg>
+            </button>
+          </div>
+          <p class="chapter-heading">Course map</p>
+          <ol class="chapter-list">
+            <li>
+              <button class="chapter-item" type="button" data-chapter="1" disabled>
+                <span class="chapter-name">Notice the problem</span>
+                <span class="chapter-state">Upcoming</span>
+              </button>
+            </li>
+            <li>
+              <button class="chapter-item" type="button" data-chapter="2" disabled>
+                <span class="chapter-name">What is a window pull?</span>
+                <span class="chapter-state">Upcoming</span>
+              </button>
+            </li>
+            <li>
+              <button class="chapter-item" type="button" data-chapter="3" disabled>
+                <span class="chapter-name">Five frames, one scene</span>
+                <span class="chapter-state">Upcoming</span>
+              </button>
+            </li>
+            <li>
+              <button class="chapter-item" type="button" data-chapter="4" disabled>
+                <span class="chapter-name">Build the blend</span>
+                <span class="chapter-state">Upcoming</span>
+              </button>
+            </li>
+            <li>
+              <button class="chapter-item" type="button" data-chapter="5" disabled>
+                <span class="chapter-name">Knowledge check</span>
+                <span class="chapter-state">Upcoming</span>
+              </button>
+            </li>
+            <li>
+              <button class="chapter-item" type="button" data-chapter="6" disabled>
+                <span class="chapter-name">Take it with you</span>
+                <span class="chapter-state">Upcoming</span>
+              </button>
+            </li>
+          </ol>
+          <div class="sidebar-progress">
+            <b>Your progress</b>
+            <div
+              class="sidebar-progress-track"
+              role="progressbar"
+              aria-label="Lesson progress"
+              aria-valuemin="0"
+              aria-valuemax="6"
+              aria-valuenow="1"
+            >
+              <span id="sidebar-progress-bar"></span>
+            </div>
+            <span id="sidebar-progress-text">1 of 6 sections complete</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <script src="assets/js/lesson.js"></script>
+  </body>
+</html>

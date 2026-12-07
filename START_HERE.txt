@@ -1,0 +1,18 @@
+ROOM WITH A VIEW
+A self-guided real estate photography lesson by Ben Tims Media
+
+Open index.html in a current web browser and keep the assets folder beside it.
+No internet connection, account, or installation is needed. It takes about
+6 minutes.
+
+Learning objective
+Given a bright-view, dark-interior property scene, choose exposures and a
+selective blend approach that preserves useful detail in both areas while
+keeping the finished image natural.
+
+The lesson has six short pages. Use the arrows at the bottom right to move
+through them; the course map shows where you are. The last page opens after
+the knowledge check, which needs three of five correct and can be retried.
+
+DESIGN_NOTES.md explains the design decisions. IMAGE_SOURCES.txt records
+where the photos come from.
