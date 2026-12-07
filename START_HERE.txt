@@ -14,5 +14,4 @@ The lesson has six short pages. Use the arrows at the bottom right to move
 through them; the course map shows where you are. The last page opens after
 the knowledge check, which needs three of five correct and can be retried.
 
-DESIGN_NOTES.md explains the design decisions. IMAGE_SOURCES.txt records
-where the photos come from.
+DESIGN_NOTES.md explains the design decisions.
